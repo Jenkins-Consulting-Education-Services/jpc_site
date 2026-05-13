@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jenkins Platform Consulting LLC — DevOps and platform engineering consulting. Build. Automate. Deploy. Based in Uniontown, PA." />
+  <title>Jenkins Platform Consulting LLC | Build. Automate. Deploy.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-name">Jenkins Platform Consulting</span>
+        <span class="logo-tagline">Build. Automate. Deploy.</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pillars">5 Pillars</a></li>
+        <li><a href="#how-it-works">Process</a></li>
+        <li><a href="#why-jpc">Why JPC</a></li>
+        <li class="nav-cta"><a href="#contact" class="btn btn-primary">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-glow"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">DevOps &amp; Platform Engineering Consulting</div>
+        <h1 class="hero-headline">
+          Build.<br />
+          <span class="gold">Automate.</span><br />
+          Deploy.
+        </h1>
+        <p class="hero-sub">
+          DevOps and platform engineering consulting that eliminates friction, automates toil,
+          and scales your engineering organization.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Schedule an Assessment</a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Pillar Framework</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Fixed</span>
+            <span class="stat-label">Price Assessment</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">End-to-End</span>
+            <span class="stat-label">Delivery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-icon">⚙️</div>
+          <p class="about-quote">
+            From biology labs to
+            <em>enterprise Kubernetes migrations</em> —
+            an unconventional path to platform engineering mastery.
+          </p>
+          <div class="about-meta">
+            <span>MS Computer Science — 3.9 GPA · 11 months</span>
+            <span>Engineering Productivity &amp; CI/CD Leadership</span>
+            <span>Uniontown, PA · Founded 2026</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">About the Founder</span>
+          <h2 class="section-title">A Different Kind of Consultant</h2>
+          <p>
+            The path to platform engineering started in biology and chemistry labs — hands-on,
+            experimental, data-driven. A pivot to teaching Honors Biology and other sciences
+            followed, building the ability to explain complex systems clearly to any audience.
+          </p>
+          <p>
+            A summer coding camp changed everything. The moment programming clicked, there was
+            no going back. That curiosity turned into an MS in Computer Science — completed
+            in 11 months with a 3.9 GPA while working two jobs.
+          </p>
+          <p>
+            That foundation translated directly to industry impact: building and leading the
+            Engineering Productivity department at a major safety company. Owning CI/CD
+            infrastructure, build systems, Ansible automation, Python tooling, and a full
+            Kubernetes migration on vSphere — for the entire software engineering organization.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-dot"></div>
+              <span>Owned enterprise CI/CD infrastructure end-to-end</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-dot"></div>
+              <span>Led Kubernetes migration on vSphere for full engineering org</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-dot"></div>
+              <span>Built Ansible automation and Python tooling at scale</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-dot"></div>
+              <span>Educator background — explains strategy, not just tactics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES ══ -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label">Engagements</span>
+        <h2 class="section-title">Services &amp; Pricing</h2>
+        <p class="section-sub">
+          Transparent, fixed-price engagements designed to deliver real outcomes —
+          not billable hours.
+        </p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card featured">
+          <div class="service-number">01 · Start Here</div>
+          <div class="service-name">Engineering Assessment</div>
+          <div class="service-price">$10,000
+            <span class="price-note">Fixed Price</span>
+          </div>
+          <p class="service-desc">
+            A comprehensive 5-pillar evaluation covering CI/CD, Tooling, Automation,
+            Standardization, and Productivity. Delivers a full written report,
+            prioritized roadmap, and three proposal options tailored to your goals.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">CI/CD Review</span>
+            <span class="service-tag">Full Report</span>
+            <span class="service-tag">Roadmap</span>
+            <span class="service-tag">3 Proposals</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <div class="service-name">Pillar Projects</div>
+          <div class="service-price">$15,000 – $20,000
+            <span class="price-note">Per Engagement</span>
+          </div>
+          <p class="service-desc">
+            Targeted implementation across any of the five pillars. Ideal for organizations
+            ready to act on a specific area of the roadmap with focused, expert delivery.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Targeted</span>
+            <span class="service-tag">Implementation</span>
+            <span class="service-tag">One Pillar</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <div class="service-name">Full Platform Modernization</div>
+          <div class="service-price">$75,000 – $100,000
+            <span class="price-note">End-to-End</span>
+          </div>
+          <p class="service-desc">
+            Complete transformation of your engineering infrastructure. End-to-end
+            redesign and delivery across all pillars — CI/CD, tooling, automation,
+            standards, and productivity.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">All Pillars</span>
+            <span class="service-tag">Full Transformation</span>
+            <span class="service-tag">Org-Wide</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">04</div>
+          <div class="service-name">Monthly Retainer</div>
+          <div class="service-price">$7,500 – $10,000
+            <span class="price-note">Per Month</span>
+          </div>
+          <p class="service-desc">
+            Ongoing platform engineering support and continuous improvement. Stay ahead
+            of technical debt and keep your engineering infrastructure running at peak
+            efficiency month over month.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Ongoing</span>
+            <span class="service-tag">Continuous</span>
+            <span class="service-tag">Improvement</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 5 PILLARS ══ -->
+  <section id="pillars" class="section section-alt">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label">The Framework</span>
+        <h2 class="section-title">The 5 Pillars</h2>
+        <p class="section-sub">
+          Every engagement is structured around five proven pillars that together
+          define a healthy, modern engineering platform.
+        </p>
+      </div>
+      <div class="pillars-grid">
+
+        <div class="pillar-card">
+          <div class="pillar-icon">🔄</div>
+          <div class="pillar-name">CI/CD Pipeline Health</div>
+          <p class="pillar-desc">
+            Evaluate and modernize your build, test, and deployment pipelines to be
+            fast, reliable, and repeatable.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">🛠️</div>
+          <div class="pillar-name">Developer Tooling</div>
+          <p class="pillar-desc">
+            Audit the tools engineers use every day and replace friction with workflows
+            that accelerate delivery.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">🤖</div>
+          <div class="pillar-name">Automation Coverage</div>
+          <p class="pillar-desc">
+            Identify manual toil across the SDLC and systematically automate it using
+            Ansible, Python, and platform-native tooling.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">📐</div>
+          <div class="pillar-name">Standardization</div>
+          <p class="pillar-desc">
+            Establish shared conventions, templates, and golden paths that reduce
+            cognitive load and onboarding time across teams.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">📈</div>
+          <div class="pillar-name">Engineering Productivity</div>
+          <p class="pillar-desc">
+            Measure, monitor, and continuously improve the metrics that reflect how
+            effectively your engineering organization ships value.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ══ -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label">Process</span>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">
+          A clear, repeatable process from first conversation to ongoing delivery.
+        </p>
+      </div>
+      <div class="steps-grid">
+
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <div class="step-title">Assessment</div>
+          <p class="step-desc">
+            Deep-dive evaluation of your engineering platform across all five pillars.
+            Interviews, tooling audits, and pipeline analysis included.
+          </p>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <div class="step-title">Report &amp; Roadmap</div>
+          <p class="step-desc">
+            A full written report with findings, a prioritized improvement roadmap,
+            and clear next steps ranked by impact and effort.
+          </p>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <div class="step-title">Proposal Selection</div>
+          <p class="step-desc">
+            Choose from three tailored proposals — each with defined scope, timeline,
+            and fixed pricing. No surprises, no open-ended commitments.
+          </p>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">4</div>
+          <div class="step-title">Delivery &amp; Support</div>
+          <p class="step-desc">
+            Hands-on implementation by the consultant who wrote the roadmap —
+            with ongoing support available through the monthly retainer.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ WHY JPC ══ -->
+  <section id="why-jpc" class="section section-alt">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label">Differentiators</span>
+        <h2 class="section-title">Why Jenkins Platform Consulting</h2>
+        <p class="section-sub">
+          There's no shortage of consultants. Here's what makes this engagement different.
+        </p>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-icon">💪</div>
+          <div class="why-title">Hands-On Expertise, Not Theory</div>
+          <p class="why-desc">
+            The founder built and ran real CI/CD infrastructure, led real Kubernetes migrations,
+            and wrote real Ansible automation — for a major enterprise engineering organization.
+            The advice comes from experience, not slide decks.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🔀</div>
+          <div class="why-title">Platform-Agnostic Approach</div>
+          <p class="why-desc">
+            Whether you're on GitHub Actions, Jenkins, GitLab CI, CircleCI, or something
+            custom — the assessment and delivery work with your stack, not against it.
+            No vendor lock-in, no upsells.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🏷️</div>
+          <div class="why-title">Fixed-Price Assessments</div>
+          <p class="why-desc">
+            The Engineering Assessment is $10,000. Period. No hourly overruns, no scope
+            creep billing. You know exactly what you're getting and exactly what it costs
+            before you sign anything.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Ready to Build Better?</h2>
+        <p class="section-sub">
+          Start with the Engineering Assessment — a fixed-price, 5-pillar evaluation that
+          gives you a full picture of where you are and exactly how to move forward.
+        </p>
+        <div class="contact-card">
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">bill@jenkinsplatformco.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🌐</div>
+              <div>
+                <div class="contact-item-label">Website</div>
+                <div class="contact-item-value">jenkinsplatformco.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">Uniontown, PA · Remote-first, nationwide</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <a href="mailto:bill@jenkinsplatformco.com?subject=Engineering Assessment Inquiry"
+             class="btn btn-primary">
+            Schedule an Assessment
+          </a>
+          <a href="mailto:bill@jenkinsplatformco.com"
+             class="btn btn-outline">
+            Send a Message
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="gold">JPC</span> Jenkins Platform Consulting LLC
+      </div>
+      <div class="footer-location">Uniontown, PA · Founded 2026</div>
+      <div class="footer-copy">
+        &copy; 2026 Jenkins Platform Consulting LLC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Mobile hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+    });
+
+    // Close mobile nav on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const links = document.querySelectorAll('.nav-links a[href^="#"]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          links.forEach(link => {
+            link.style.color = link.getAttribute('href') === '#' + entry.target.id
+              ? 'var(--gold)' : '';
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
+</html>
